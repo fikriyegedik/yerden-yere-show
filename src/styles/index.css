@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stage-black: #050505;
+  --color-velvet-dark: #160303;
+  --color-burgundy: #35080C;
+  --color-neon-red: #FF202E;
+  --color-warm-white: #FFF5F0;
+  --color-amber-stage: #FFB347;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Barlow Condensed", "Manrope", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #050505;
+    color: #FFF5F0;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #050505;
+    color: #FFF5F0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom theatrical scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #35080C;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #FF202E;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FF202E;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle film grain overlay */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.06'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Subtle Stage Grid Texture */
+.stage-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 245, 240, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 245, 240, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Velvet curtain vertical folds */
+.velvet-curtain-left {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(22, 3, 3, 0.96) 0px,
+      rgba(74, 10, 16, 0.92) 22px,
+      rgba(14, 2, 2, 0.98) 46px,
+      rgba(53, 8, 12, 0.94) 70px,
+      rgba(10, 1, 1, 0.99) 92px
+    ),
+    linear-gradient(180deg, #1a0305 0%, #35080C 45%, #160303 100%);
+  box-shadow: inset -30px 0 60px rgba(0, 0, 0, 0.85), 25px 0 60px rgba(0, 0, 0, 0.9);
+}
+
+.velvet-curtain-right {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(10, 1, 1, 0.99) 0px,
+      rgba(53, 8, 12, 0.94) 22px,
+      rgba(14, 2, 2, 0.98) 46px,
+      rgba(74, 10, 16, 0.92) 70px,
+      rgba(22, 3, 3, 0.96) 92px
+    ),
+    linear-gradient(180deg, #1a0305 0%, #35080C 45%, #160303 100%);
+  box-shadow: inset 30px 0 60px rgba(0, 0, 0, 0.85), -25px 0 60px rgba(0, 0, 0, 0.9);
+}
+
+/* Neon glow utilities */
+.neon-glow {
+  box-shadow:
+    0 0 18px rgba(255, 32, 46, 0.45),
+    0 0 42px rgba(255, 32, 46, 0.2);
+}
+
+.neon-text-glow {
+  text-shadow:
+    0 0 18px rgba(255, 32, 46, 0.55),
+    0 0 40px rgba(255, 32, 46, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
