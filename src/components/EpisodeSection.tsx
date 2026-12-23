@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { ExternalLink, Play, Ticket, X } from 'lucide-react';
+import { Play, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { YOUTUBE_CHANNEL_URL, featuredEpisodes, type EpisodeItem } from '../data/episodes';
 import { useReducedMotion } from '../hooks/useReducedMotion';
@@ -60,10 +60,10 @@ export function EpisodeSection() {
               07 — YOUTUBE ARŞİVİ
             </span>
             <h2 className="mt-3 leading-[0.98] text-[#FFF5F0]">
-              <span className="block font-[var(--font-display)] text-4xl uppercase tracking-[0.02em] sm:text-5xl">
+              <span className="block font-display text-4xl uppercase tracking-[0.02em] sm:text-5xl">
                 YERDEN YERE DÜŞEN
               </span>
-              <span className="block font-[var(--font-serif)] text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
+              <span className="block font-serif text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
                 Son Bölümler
               </span>
             </h2>
@@ -81,7 +81,6 @@ export function EpisodeSection() {
               onClick={() => trackEvent('youtube_channel_click')}
             >
               TÜM BÖLÜMLERİ İZLE
-              <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
             </NeonButton>
           </AnimatedText>
         </div>
@@ -135,7 +134,7 @@ export function EpisodeSection() {
               </button>
 
               <div className="flex flex-1 flex-col justify-between p-6">
-                <h3 className="font-[var(--font-serif)] text-2xl font-bold leading-snug text-[#FFF5F0] transition-colors group-hover:text-[#FF202E] sm:text-3xl">
+                <h3 className="font-serif text-2xl font-bold leading-snug text-[#FFF5F0] transition-colors group-hover:text-[#FF202E] sm:text-3xl">
                   <button
                     type="button"
                     onClick={() => openEpisode(leadEpisode)}
@@ -195,7 +194,7 @@ export function EpisodeSection() {
                     <span className="font-mono text-[10px] font-bold uppercase tracking-[0.22em] text-[#FF202E]">
                       {ep.episodeLabel}
                     </span>
-                    <h3 className="mt-1.5 font-[var(--font-serif)] text-xl font-bold leading-snug text-[#FFF5F0] transition-colors group-hover:text-[#FF202E]">
+                    <h3 className="mt-1.5 font-serif text-xl font-bold leading-snug text-[#FFF5F0] transition-colors group-hover:text-[#FF202E]">
                       <button
                         type="button"
                         onClick={() => openEpisode(ep)}
@@ -222,7 +221,7 @@ export function EpisodeSection() {
             <p className="font-mono text-[11px] font-bold uppercase tracking-[0.22em] text-[#FFB347]">
               EKRANDAN İZLEMEK YETMEZ
             </p>
-            <p className="mt-1 font-[var(--font-serif)] text-2xl italic font-bold text-[#FFF5F0] sm:text-3xl">
+            <p className="mt-1 font-serif text-2xl italic font-bold text-[#FFF5F0] sm:text-3xl">
               Bir sonraki bölümde kahkahayı yerinden yaşa.
             </p>
           </div>
@@ -234,7 +233,6 @@ export function EpisodeSection() {
             }}
             className="w-full shrink-0 sm:w-auto"
           >
-            <Ticket className="h-4 w-4" aria-hidden="true" />
             SEYİRCİ OL
           </NeonButton>
         </div>
@@ -267,7 +265,7 @@ export function EpisodeSection() {
                   <span className="font-mono text-[10px] font-bold uppercase tracking-[0.22em] text-[#FF202E]">
                     {activeEpisode.episodeLabel}
                   </span>
-                  <h3 className="line-clamp-1 font-[var(--font-serif)] text-lg font-bold text-[#FFF5F0]">
+                  <h3 className="line-clamp-1 font-serif text-lg font-bold text-[#FFF5F0]">
                     {activeEpisode.title}
                   </h3>
                 </div>

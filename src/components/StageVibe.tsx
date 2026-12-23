@@ -47,7 +47,7 @@ export function StageVibe() {
           <span className="text-[11px] font-bold uppercase tracking-[0.26em] text-[#FFB347]">
             05 — KULİS & ATMOSFER
           </span>
-          <h2 className="mt-3 font-[var(--font-serif)] text-3xl font-bold italic text-[#FFF5F0] sm:text-5xl">
+          <h2 className="mt-3 font-serif text-3xl font-bold italic text-[#FFF5F0] sm:text-5xl">
             Bu Gece Sahnede Ne Olur?
           </h2>
         </AnimatedText>
@@ -91,7 +91,7 @@ export function StageVibe() {
               exit={reducedMotion ? undefined : { opacity: 0, y: -12 }}
               transition={{ duration: 0.28 }}
             >
-              <blockquote className="font-[var(--font-serif)] text-2xl italic leading-snug text-[#FFF5F0] sm:text-4xl">
+              <blockquote className="font-serif text-2xl italic leading-snug text-[#FFF5F0] sm:text-4xl">
                 {current.quote}
               </blockquote>
               <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-[#FFF5F0]/75 sm:text-base">

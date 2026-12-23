@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Radio, Shuffle, Zap } from 'lucide-react';
+import { Shuffle } from 'lucide-react';
 import { CHAOS_CHANNELS, STAGE_CUES } from '../data/chaosLab';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { trackEvent } from '../lib/analytics';
@@ -84,7 +84,6 @@ export function ChaosLab() {
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <span className="inline-flex items-center gap-2 font-mono text-xs tracking-[0.22em] text-[#FF202E]">
-                <Radio className="h-3.5 w-3.5 animate-pulse" />
                 03 — İNTERAKTİF REJİ MASASI
               </span>
               <h2 className="mt-3 font-display text-5xl font-extrabold uppercase tracking-tight text-[#FFF5F0] sm:text-6xl">
@@ -149,8 +148,7 @@ export function ChaosLab() {
                 <span className="font-mono text-xs tracking-[0.2em] text-[#FF202E]">
                   MONITOR // {active.code}
                 </span>
-                <div className="flex items-center gap-2 font-mono text-xs text-[#FFF5F0]/70">
-                  <Zap className="h-3.5 w-3.5 text-[#FF9E3D]" />
+                <div className="font-mono text-xs text-[#FFF5F0]/70">
                   <span>KAOS SEVİYESİ: %{active.intensity}</span>
                 </div>
               </div>

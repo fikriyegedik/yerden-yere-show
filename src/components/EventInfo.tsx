@@ -93,7 +93,7 @@ export function EventInfo() {
                   </span>
                 </div>
 
-                <h2 className="mt-5 font-[var(--font-display)] text-4xl uppercase tracking-wide text-[#FFF5F0] sm:text-5xl md:text-6xl">
+                <h2 className="mt-5 font-display text-4xl uppercase tracking-wide text-[#FFF5F0] sm:text-5xl md:text-6xl">
                   {activeEvent.title}
                 </h2>
 
@@ -103,7 +103,7 @@ export function EventInfo() {
                       <Calendar className="h-3.5 w-3.5 text-[#FF202E]" aria-hidden="true" />
                       <span>TARİH</span>
                     </div>
-                    <div className="mt-1.5 font-[var(--font-serif)] text-2xl font-bold text-[#FFF5F0]">
+                    <div className="mt-1.5 font-serif text-2xl font-bold text-[#FFF5F0]">
                       {activeEvent.date}
                     </div>
                   </div>
@@ -113,7 +113,7 @@ export function EventInfo() {
                       <Clock className="h-3.5 w-3.5 text-[#FF202E]" aria-hidden="true" />
                       <span>SAAT</span>
                     </div>
-                    <div className="mt-1.5 font-[var(--font-serif)] text-2xl font-bold text-[#FFF5F0]">
+                    <div className="mt-1.5 font-serif text-2xl font-bold text-[#FFF5F0]">
                       {activeEvent.time}
                     </div>
                   </div>
@@ -123,7 +123,7 @@ export function EventInfo() {
                       <MapPin className="h-3.5 w-3.5 text-[#FF202E]" aria-hidden="true" />
                       <span>MEKÂN</span>
                     </div>
-                    <div className="mt-1.5 font-[var(--font-serif)] text-2xl font-bold text-[#FFF5F0]">
+                    <div className="mt-1.5 font-serif text-2xl font-bold text-[#FFF5F0]">
                       {activeEvent.venue}
                     </div>
                   </div>
@@ -132,7 +132,7 @@ export function EventInfo() {
 
               {/* Ticket Tear-Off Stub Right Section */}
               <div className="relative flex flex-col items-center justify-center border-t border-dashed border-white/20 bg-white/[0.025] p-7 text-center sm:p-8 md:col-span-4 md:border-t-0">
-                <p className="font-[var(--font-serif)] text-xl italic text-[#FFF5F0]">
+                <p className="font-serif text-xl italic text-[#FFF5F0]">
                   {activeEvent.note}
                 </p>
 
@@ -144,7 +144,7 @@ export function EventInfo() {
                         e.preventDefault();
                         scrollToApply();
                       }}
-                      className="w-full py-4"
+                      className="w-full"
                     >
                       <Ticket className="h-4 w-4" aria-hidden="true" />
                       {activeEvent.ctaLabel}
@@ -175,7 +175,7 @@ export function EventInfo() {
             <span className="inline-block border border-white/20 bg-[#050505] px-4 py-1 text-[11px] font-bold uppercase tracking-[0.28em] text-[#FFF5F0]/75">
               {fallbackEventAnnouncement.badge}
             </span>
-            <h2 className="mt-4 font-[var(--font-serif)] text-4xl font-bold italic text-[#FFF5F0] sm:text-5xl">
+            <h2 className="mt-4 font-serif text-4xl font-bold italic text-[#FFF5F0] sm:text-5xl">
               {fallbackEventAnnouncement.title}
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-base text-[#FFF5F0]/75">

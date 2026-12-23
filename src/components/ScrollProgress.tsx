@@ -12,16 +12,10 @@ const STAGES = [
 ];
 
 export function ScrollProgress() {
-  const [progress, setProgress] = useState(0);
   const [activeId, setActiveId] = useState('hero');
 
   useEffect(() => {
     const onScroll = () => {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
-      setProgress(pct);
-
       for (let i = STAGES.length - 1; i >= 0; i--) {
         const el = document.getElementById(STAGES[i].id);
         if (el) {
@@ -45,17 +39,6 @@ export function ScrollProgress() {
 
   return (
     <>
-      {/* Top hairline broadcast progress */}
-      <div
-        aria-hidden="true"
-        className="fixed top-0 left-0 right-0 z-50 h-[2px] bg-[#FFF5F0]/5 pointer-events-none"
-      >
-        <div
-          className="h-full bg-gradient-to-r from-[#FF202E] via-[#FF9E3D] to-[#FF202E] transition-[width] duration-100"
-          style={{ width: `${progress}%` }}
-        />
-      </div>
-
       {/* Right-edge Stage Cue Rail (Desktop) */}
       <aside
         aria-label="Sahne Akışı Navigasyonu"

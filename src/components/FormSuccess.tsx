@@ -31,7 +31,7 @@ export function FormSuccess({ applicantName, mode, onReset }: FormSuccessProps) 
           <CheckCircle2 className="h-8 w-8" aria-hidden="true" />
         </div>
 
-        <h3 className="font-[var(--font-display)] text-2xl font-extrabold uppercase tracking-tight text-[#FFF5F0] sm:text-3xl">
+        <h3 className="font-display text-2xl font-extrabold uppercase tracking-tight text-[#FFF5F0] sm:text-3xl">
           BAŞVURUN SAHNE ARKASINA ULAŞTI!
         </h3>
 

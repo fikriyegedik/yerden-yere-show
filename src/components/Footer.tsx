@@ -1,4 +1,3 @@
-import { Mail, Ticket } from 'lucide-react';
 import logoImg from '../assets/yerden-yere-logo.jpg';
 import { legalLinks, socialLinks } from '../data/socialLinks';
 import { trackEvent } from '../lib/analytics';
@@ -42,14 +41,13 @@ export function Footer() {
               loading="lazy"
             />
             <div>
-              <p className="font-[var(--font-serif)] text-2xl italic font-bold tracking-wide text-[#FFF5F0] sm:text-3xl">
+              <p className="font-serif text-2xl italic font-bold tracking-wide text-[#FFF5F0] sm:text-3xl">
                 İzledin, güldün. Şimdi Yerden Yere gel.
               </p>
               <a
                 href={`mailto:${legalLinks.contactEmail}`}
-                className="mt-1 inline-flex items-center gap-2 text-xs font-medium text-[#FFF5F0]/65 transition-colors hover:text-[#FFB347]"
+                className="mt-1 inline-block text-xs font-medium text-[#FFF5F0]/65 transition-colors hover:text-[#FFB347]"
               >
-                <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                 {legalLinks.contactEmail}
               </a>
             </div>
@@ -62,7 +60,6 @@ export function Footer() {
               document.getElementById('apply')?.scrollIntoView({ behavior: 'smooth' });
             }}
           >
-            <Ticket className="h-4 w-4" aria-hidden="true" />
             SEYİRCİ OL
           </NeonButton>
         </div>
@@ -96,6 +93,24 @@ export function Footer() {
               </a>
             ))}
           </div>
+        </div>
+
+        {/* Sponsored By */}
+        <div className="mt-8 border-t border-white/10 pt-6 text-center">
+          <a
+            href="https://yorkandchapel.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="York and Chapel Türkiye"
+            className="group inline-flex flex-col items-center gap-1 text-[#FFF5F0]/55 transition-colors hover:text-[#FFF5F0]"
+          >
+            <span className="text-[11px] uppercase tracking-[0.2em]">
+              Sponsored by York &amp; Chapel · Web Tasarım ve Yazılım
+            </span>
+            <span className="text-2xl font-extrabold tracking-tight text-[#FFF5F0]/80 transition-colors group-hover:text-[#02b2ff]">
+              Y&amp;C
+            </span>
+          </a>
         </div>
       </div>
     </footer>

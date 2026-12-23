@@ -2,7 +2,6 @@ import { Suspense, lazy, useState } from 'react';
 import { AudienceForm } from './components/AudienceForm';
 import { ChaosLab } from './components/ChaosLab';
 import { EventInfo } from './components/EventInfo';
-import { FloatingCTA } from './components/FloatingCTA';
 import { Footer } from './components/Footer';
 import { GuestsSection } from './components/GuestsSection';
 import { Hero } from './components/Hero';
@@ -55,7 +54,6 @@ export function App() {
       </main>
 
       <Footer />
-      <FloatingCTA />
     </div>
   );
 }

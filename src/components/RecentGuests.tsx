@@ -20,10 +20,10 @@ export function RecentGuests() {
               SAHNE KONUKLARI
             </span>
             <h2 className="mt-3 leading-[0.98] text-[#FFF5F0]">
-              <span className="block font-[var(--font-display)] text-4xl uppercase tracking-[0.02em] sm:text-5xl">
+              <span className="block font-display text-4xl uppercase tracking-[0.02em] sm:text-5xl">
                 SON GELEN
               </span>
-              <span className="block font-[var(--font-serif)] text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
+              <span className="block font-serif text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
                 Konuklar
               </span>
             </h2>
@@ -80,7 +80,7 @@ export function RecentGuests() {
                     <span className="font-mono text-[10px] text-[#FF202E]">
                       {guest.num}
                     </span>
-                    <h3 className="font-[var(--font-serif)] text-2xl font-bold leading-tight text-[#FFF5F0] transition-colors group-hover:text-[#FF202E] sm:text-3xl">
+                    <h3 className="font-serif text-2xl font-bold leading-tight text-[#FFF5F0] transition-colors group-hover:text-[#FF202E] sm:text-3xl">
                       {guest.name}
                     </h3>
                   </div>

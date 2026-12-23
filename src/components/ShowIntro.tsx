@@ -108,7 +108,7 @@ export function ShowIntro() {
         className="mb-16 border-y border-white/10 bg-[#050505]/90 py-3.5 overflow-hidden"
       >
         <div
-          className={`flex w-max items-center gap-10 whitespace-nowrap font-[var(--font-serif)] text-lg italic tracking-wider text-[#FFF5F0]/80 ${
+          className={`flex w-max items-center gap-10 whitespace-nowrap font-serif text-lg italic tracking-wider text-[#FFF5F0]/80 ${
             reducedMotion ? '' : 'animate-[marquee_26s_linear_infinite]'
           }`}
         >
@@ -137,10 +137,10 @@ export function ShowIntro() {
                 02 — PROGRAMIN RUHU
               </span>
               <h2 className="mt-3 leading-[0.98] text-[#FFF5F0]">
-                <span className="block font-[var(--font-display)] text-4xl uppercase tracking-[0.02em] sm:text-5xl">
+                <span className="block font-display text-4xl uppercase tracking-[0.02em] sm:text-5xl">
                   BURADA HER ŞEY
                 </span>
-                <span className="block font-[var(--font-serif)] text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
+                <span className="block font-serif text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
                   Planlı Değil.
                 </span>
               </h2>
@@ -171,7 +171,7 @@ export function ShowIntro() {
                           {act.num}
                         </span>
                         <span
-                          className={`font-[var(--font-serif)] text-xl font-bold tracking-wide transition-colors sm:text-2xl ${
+                          className={`font-serif text-xl font-bold tracking-wide transition-colors sm:text-2xl ${
                             isOpen ? 'text-[#FFF5F0]' : 'text-[#FFF5F0]/65 hover:text-[#FFF5F0]'
                           }`}
                         >
@@ -259,7 +259,7 @@ export function ShowIntro() {
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent opacity-80"
                 />
                 <div className="absolute right-5 bottom-5 left-5 flex items-end justify-between gap-4">
-                  <p className="font-[var(--font-serif)] text-xl italic text-[#FFF5F0] sm:text-2xl">
+                  <p className="font-serif text-xl italic text-[#FFF5F0] sm:text-2xl">
                     “Sahneye adım attığın an kurallar biter.”
                   </p>
                   <span className="shrink-0 border border-[#FF202E]/50 bg-[#050505]/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-[#FF202E]">

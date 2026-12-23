@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Play, Users, X } from 'lucide-react';
+import { ArrowUpRight, Play, X } from 'lucide-react';
 import { RECENT_GUESTS, type GuestAppearance } from '../data/guests';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { trackEvent } from '../lib/analytics';
@@ -89,7 +89,6 @@ export function GuestsSection() {
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <span className="inline-flex items-center gap-2 font-mono text-xs tracking-[0.22em] text-[#FF9E3D]">
-                <Users className="h-3.5 w-3.5 text-[#FF202E]" />
                 04 — SAHNEDEN GEÇENLER
               </span>
               <h2 className="mt-3 font-display text-5xl font-extrabold uppercase leading-[0.94] tracking-tight text-[#FFF5F0] sm:text-6xl">

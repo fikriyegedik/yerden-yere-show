@@ -111,7 +111,7 @@ export function Navbar() {
               <img
                 src={logoImg}
                 alt="Yerden Yere Show"
-                className="h-9 w-auto sm:h-11 mix-blend-screen transition-transform duration-300 group-hover:scale-105"
+                className="h-12 w-auto sm:h-14 md:h-16 mix-blend-screen transition-transform duration-300 group-hover:scale-105"
               />
             </a>
           </div>
@@ -125,7 +125,6 @@ export function Navbar() {
                 trackEvent('nav_cta_click');
                 handleNavClick('apply');
               }}
-              className="!px-3.5 !py-2 !text-[10px] sm:!px-5 sm:!py-2.5 sm:!text-xs"
             >
               <Ticket className="h-3.5 w-3.5" aria-hidden="true" />
               <span>SEYİRCİ OL</span>
@@ -198,7 +197,7 @@ export function Navbar() {
                           >
                             {item.num}
                           </span>
-                          <span className="font-[var(--font-serif)] text-3xl font-semibold italic tracking-wide transition-transform duration-300 group-hover:translate-x-1.5 sm:text-4xl">
+                          <span className="font-serif text-3xl font-semibold italic tracking-wide transition-transform duration-300 group-hover:translate-x-1.5 sm:text-4xl">
                             {item.label}
                           </span>
                         </a>

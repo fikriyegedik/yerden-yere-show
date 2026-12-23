@@ -213,13 +213,13 @@ export function IntroCurtain({ onComplete }: IntroCurtainProps) {
       ref={containerRef}
       role="dialog"
       aria-label="Yerden Yere Show açılış perdesi"
-      className="fixed inset-0 z-50 h-[100dvh] w-full overflow-hidden bg-[#050505]"
+      className="fixed inset-0 z-50 h-[100dvh] w-full overflow-hidden"
     >
-      {/* Warm stage spotlight behind curtains */}
+      {/* Warm stage spotlight behind curtains (transparent edges so site shows right through the ellipse glow) */}
       <div
         ref={spotlightRef}
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,32,46,0.22)_0%,rgba(255,179,71,0.08)_30%,rgba(5,5,5,0.96)_72%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,32,46,0.28)_0%,rgba(255,179,71,0.12)_35%,transparent_72%)]"
       />
 
       {/* Secondary deeper drape layers (desktop) */}
@@ -264,17 +264,6 @@ export function IntroCurtain({ onComplete }: IntroCurtainProps) {
             className="relative w-56 sm:w-80 md:w-96 mix-blend-screen select-none"
           />
         </div>
-      </div>
-
-      {/* Skip / Open Curtain Control */}
-      <div className="absolute bottom-8 left-1/2 z-20 -translate-x-1/2">
-        <button
-          type="button"
-          onClick={() => openCurtainsNow(true)}
-          className="cursor-pointer rounded-sm border border-[#FFF5F0]/25 bg-[#050505]/70 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#FFF5F0]/90 backdrop-blur-md transition-all hover:border-[#FF202E] hover:text-white"
-        >
-          PERDEYİ AÇ
-        </button>
       </div>
     </div>
   );

@@ -1,5 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod';
-import { AlertCircle, Loader2, Send } from 'lucide-react';
+import { AlertCircle, Loader2 } from 'lucide-react';
 import { useRef, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { legalLinks } from '../data/socialLinks';
@@ -130,10 +130,10 @@ export function AudienceForm() {
             08 — SEYİRCİ BAŞVURUSU
           </span>
           <h2 className="mt-3 leading-[0.98] text-[#FFF5F0]">
-            <span className="block font-[var(--font-display)] text-4xl uppercase tracking-[0.02em] sm:text-5xl">
+            <span className="block font-display text-4xl uppercase tracking-[0.02em] sm:text-5xl">
               SEYİRCİ KOLTUĞUNDA
             </span>
-            <span className="block font-[var(--font-serif)] text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
+            <span className="block font-serif text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
               Yerini Al!
             </span>
           </h2>
@@ -398,7 +398,7 @@ export function AudienceForm() {
                   <NeonButton
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full py-4 text-sm"
+                    className="w-full"
                   >
                     {isSubmitting ? (
                       <>
@@ -406,10 +406,7 @@ export function AudienceForm() {
                         GÖNDERİLİYOR...
                       </>
                     ) : (
-                      <>
-                        <Send className="h-4 w-4" aria-hidden="true" />
-                        BAŞVUR
-                      </>
+                      'BAŞVUR'
                     )}
                   </NeonButton>
                 </div>

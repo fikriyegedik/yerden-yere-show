@@ -30,9 +30,9 @@ const variantClasses: Record<Variant, string> = {
 };
 
 const sizeClasses: Record<Size, string> = {
-  sm: 'px-4 py-2 text-xs tracking-[0.14em]',
-  md: 'px-6 py-3.5 text-xs sm:text-sm tracking-[0.14em]',
-  lg: 'px-8 py-4 text-sm sm:text-base tracking-[0.16em]',
+  sm: 'h-10 sm:h-11 px-4 sm:px-5 text-[11px] sm:text-xs tracking-[0.14em]',
+  md: 'h-10 sm:h-11 px-4 sm:px-5 text-[11px] sm:text-xs tracking-[0.14em]',
+  lg: 'h-10 sm:h-11 px-4 sm:px-5 text-[11px] sm:text-xs tracking-[0.14em]',
 };
 
 export function NeonButton({
@@ -43,7 +43,7 @@ export function NeonButton({
   ...props
 }: ButtonProps | AnchorProps) {
   const baseClasses =
-    'group relative inline-flex items-center justify-center gap-2.5 overflow-hidden rounded-sm font-bold uppercase transition-all duration-300 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none cursor-pointer';
+    'group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-sm font-bold uppercase whitespace-nowrap transition-all duration-300 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none cursor-pointer';
 
   const combined = `${baseClasses} ${sizeClasses[size]} ${variantClasses[variant]} ${className}`;
 

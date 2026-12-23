@@ -130,9 +130,11 @@ export function Hero() {
             </span>
           </div>
 
-          <h1 className="mt-5 font-[var(--font-display)] text-6xl font-extrabold uppercase leading-[0.88] tracking-tight text-[#FFF5F0] sm:text-8xl lg:text-[6.8rem]">
-            EVLADIM,
-            <span className="mt-1 block font-[var(--font-serif)] italic font-bold tracking-normal text-[#FF202E] neon-text-glow">
+          <h1 className="mt-5 font-serif uppercase leading-[0.9] text-[#FFF5F0]">
+            <span className="block text-5xl font-extrabold tracking-tight sm:text-7xl lg:text-[5.2rem]">
+              EVLADIM,
+            </span>
+            <span className="mt-1 block font-serif text-6xl italic font-bold leading-[0.88] tracking-normal text-[#FF202E] neon-text-glow sm:text-8xl lg:text-[6.8rem]">
               Hazır mısın!
             </span>
           </h1>
@@ -152,18 +154,17 @@ export function Hero() {
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-            <NeonButton size="lg" onClick={() => scrollTo('apply', 'seyirci_ol')}>
-              <Ticket className="h-4 w-4" aria-hidden="true" />
+          <div className="mt-8 flex flex-row items-center gap-2.5 sm:gap-3">
+            <NeonButton onClick={() => scrollTo('apply', 'seyirci_ol')}>
+              <Ticket className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span>SEYİRCİ OLMAK İÇİN TIKLA!</span>
             </NeonButton>
 
             <NeonButton
               variant="secondary"
-              size="lg"
               onClick={() => scrollTo('episodes', 'son_bolumler')}
             >
-              <Play className="h-4 w-4 text-[#FF202E]" aria-hidden="true" />
+              <Play className="h-3.5 w-3.5 shrink-0 text-[#FF202E]" aria-hidden="true" />
               <span>SON BÖLÜMLERİ İZLE</span>
             </NeonButton>
           </div>
