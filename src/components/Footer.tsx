@@ -42,7 +42,7 @@ export function Footer() {
             />
             <div>
               <p className="font-serif text-2xl italic font-bold tracking-wide text-[#FFF5F0] sm:text-3xl">
-                İzledin, güldün. Şimdi Yerden Yere gel.
+                İzledin güldün, şimdi seni Canlı performansı izlemek için bekliyoruz
               </p>
               <a
                 href={`mailto:${legalLinks.contactEmail}`}

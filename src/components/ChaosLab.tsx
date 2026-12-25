@@ -87,9 +87,9 @@ export function ChaosLab() {
                 03 — İNTERAKTİF REJİ MASASI
               </span>
               <h2 className="mt-3 font-display text-5xl font-extrabold uppercase tracking-tight text-[#FFF5F0] sm:text-6xl">
-                KAOSUN{' '}
+                TALK SHOW&apos;UN{' '}
                 <span className="font-serif italic font-bold tracking-normal text-[#FF202E]">
-                  Anatomisi
+                  ANATOMİSİ
                 </span>
               </h2>
             </div>

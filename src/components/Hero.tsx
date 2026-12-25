@@ -78,7 +78,7 @@ export function Hero() {
     <section
       ref={sectionRef}
       id="hero"
-      className="relative flex min-h-screen w-full items-end overflow-hidden bg-[#050505] pt-24 pb-14 sm:pb-20"
+      className="relative flex min-h-screen w-full items-end overflow-hidden bg-[#050505] pt-24 pb-8 sm:pb-12"
     >
       {/* Background Stage Photography with Scroll + Cursor Parallax */}
       <div className="absolute inset-0 overflow-hidden">
@@ -105,15 +105,11 @@ export function Hero() {
 
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/55 to-[#050505]/40"
+          className="absolute inset-0 bg-gradient-to-t from-[#050505]/90 via-[#050505]/20 to-transparent"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#050505]/95 via-[#050505]/45 to-transparent"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 left-1/3 h-96 w-96 rounded-full bg-[#FFB347]/12 blur-[120px]"
+          className="absolute inset-0 bg-gradient-to-r from-[#050505]/75 via-[#050505]/20 to-transparent"
         />
       </div>
 
@@ -130,11 +126,11 @@ export function Hero() {
             </span>
           </div>
 
-          <h1 className="mt-5 font-serif uppercase leading-[0.9] text-[#FFF5F0]">
-            <span className="block text-5xl font-extrabold tracking-tight sm:text-7xl lg:text-[5.2rem]">
+          <h1 className="mt-4 font-serif uppercase leading-[0.9] text-[#FFF5F0]">
+            <span className="block text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-[3.6rem]">
               EVLADIM,
             </span>
-            <span className="mt-1 block font-serif text-6xl italic font-bold leading-[0.88] tracking-normal text-[#FF202E] neon-text-glow sm:text-8xl lg:text-[6.8rem]">
+            <span className="mt-1 block font-serif text-5xl italic font-bold leading-[0.9] tracking-normal text-[#FF202E] neon-text-glow sm:text-6xl lg:text-[4.5rem]">
               Hazır mısın!
             </span>
           </h1>
@@ -170,7 +166,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mt-12 hidden sm:flex items-center justify-between border-t border-[#FFF5F0]/10 pt-5">
+        <div className="mt-8 hidden sm:flex items-center justify-between border-t border-[#FFF5F0]/10 pt-4">
           <p className="font-mono text-xs tracking-[0.16em] text-[#FFF5F0]/55">
             ÜNLÜ KONUKLAR • DOĞAÇLAMA SKEÇLER • SEYİRCİ OYUNLARI
           </p>

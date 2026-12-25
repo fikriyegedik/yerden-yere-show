@@ -61,7 +61,7 @@ export function EpisodeSection() {
             </span>
             <h2 className="mt-3 leading-[0.98] text-[#FFF5F0]">
               <span className="block font-display text-4xl uppercase tracking-[0.02em] sm:text-5xl">
-                YERDEN YERE DÜŞEN
+                YERDEN YERE SHOW
               </span>
               <span className="block font-serif text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
                 Son Bölümler

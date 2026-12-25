@@ -138,10 +138,10 @@ export function ShowIntro() {
               </span>
               <h2 className="mt-3 leading-[0.98] text-[#FFF5F0]">
                 <span className="block font-display text-4xl uppercase tracking-[0.02em] sm:text-5xl">
-                  BURADA HER ŞEY
+                  BURDA HİÇ BİRŞEY
                 </span>
                 <span className="block font-serif text-5xl italic font-bold text-[#FF202E] neon-text-glow sm:text-6xl">
-                  Planlı Değil.
+                  Planlı değil.
                 </span>
               </h2>
               <p className="mt-5 text-sm leading-relaxed text-[#FFF5F0]/80 sm:text-base">
